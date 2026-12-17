@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 620" fill="none">
+  <defs>
+    <linearGradient id="wall" x1="60" y1="20" x2="900" y2="600" gradientUnits="userSpaceOnUse"><stop stop-color="#EAF4FF"/><stop offset=".52" stop-color="#DCEEFF"/><stop offset="1" stop-color="#C9E3FA"/></linearGradient>
+    <linearGradient id="unit" x1="365" y1="170" x2="690" y2="340" gradientUnits="userSpaceOnUse"><stop stop-color="#fff"/><stop offset="1" stop-color="#E8F1FA"/></linearGradient>
+    <linearGradient id="screen" x1="465" y1="214" x2="535" y2="244" gradientUnits="userSpaceOnUse"><stop stop-color="#F3FAFF"/><stop offset="1" stop-color="#D9EAFE"/></linearGradient>
+    <linearGradient id="floor" x1="0" y1="460" x2="960" y2="620" gradientUnits="userSpaceOnUse"><stop stop-color="#F7FBFF"/><stop offset="1" stop-color="#D8E9F8"/></linearGradient>
+    <filter id="shadow" x="300" y="130" width="470" height="270" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="17"/></filter>
+    <filter id="soft" x="0" y="0" width="960" height="620" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="20"/></filter>
+  </defs>
+  <rect x="28" y="24" width="904" height="572" rx="42" fill="url(#wall)"/>
+  <ellipse cx="760" cy="150" rx="140" ry="110" fill="#fff" fill-opacity=".42" filter="url(#soft)"/>
+  <path d="M28 470h904v84a42 42 0 0 1-42 42H70a42 42 0 0 1-42-42v-84Z" fill="url(#floor)"/>
+  <path d="M28 470h904" stroke="#BBD7EF" stroke-opacity=".72" stroke-width="3"/>
+  <rect x="746" y="115" width="133" height="210" rx="12" fill="#C0DDF4" fill-opacity=".72"/>
+  <rect x="758" y="127" width="109" height="185" rx="7" fill="#F7FCFF"/>
+  <path d="M812.5 127v185M758 220h109" stroke="#B6D4EC" stroke-width="7"/>
+  <path d="M767 136h38v76h-38z" fill="#D9F0FF"/>
+  <path d="M817 136h42v76h-42z" fill="#D1EBFF"/>
+  <path d="M765 230h39v75h-39z" fill="#DFEFFF"/>
+  <path d="M820 230h39v75h-39z" fill="#E7F5FF"/>
+  <ellipse cx="523" cy="355" rx="203" ry="27" fill="#719CC2" fill-opacity=".22" filter="url(#shadow)"/>
+  <path d="M351 184c0-17 14-31 31-31h299c18 0 32 14 32 31v113c0 12-9 22-21 22H372c-12 0-21-10-21-22V184Z" fill="url(#unit)" stroke="#B9D0E5" stroke-width="3"/>
+  <path d="M369 186c0-8 6-14 14-14h297c8 0 14 6 14 14v82H369v-82Z" fill="#fff" fill-opacity=".8"/>
+  <path d="M381 284h303" stroke="#D1DFEC" stroke-width="3" stroke-linecap="round"/>
+  <path d="M394 299c62 11 205 11 277 0" stroke="#B8CFE2" stroke-width="5" stroke-linecap="round"/>
+  <rect x="476" y="214" width="75" height="30" rx="9" fill="url(#screen)" stroke="#D8E7F5"/>
+  <text x="513.5" y="235" fill="#4C82B8" font-family="Arial,sans-serif" font-size="17" font-weight="700" text-anchor="middle">24°</text>
+  <circle cx="650" cy="230" r="4" fill="#7FC6F8"/>
+  <path d="M500 340c-48 18-61 36-49 53 10 14 42 10 64 1" stroke="#fff" stroke-opacity=".96" stroke-width="9" stroke-linecap="round"/>
+  <path d="M555 338c-26 20-30 37-12 49 17 11 47 5 64-9" stroke="#fff" stroke-opacity=".82" stroke-width="8" stroke-linecap="round"/>
+  <path d="M602 336c-11 20-7 34 10 41 16 6 33 1 43-9" stroke="#fff" stroke-opacity=".68" stroke-width="7" stroke-linecap="round"/>
+  <path d="M130 430c2-48 2-82 24-113m-22 75c-30-14-42-30-42-50m44 75c28-12 40-28 41-47m-40 20c-27-13-36-27-36-44" stroke="#65A77B" stroke-width="7" stroke-linecap="round"/>
+  <path d="M154 344c-26-5-40-18-43-39 24-1 42 9 49 26m-27 53c-23-9-33-24-31-44 23 5 36 18 39 36m26-21c1-25 12-41 33-47 4 24-3 43-24 55m-52 57c25-8 43-4 56 13-21 12-41 11-59-3" fill="#81C89A"/>
+  <path d="M101 466h81l-8 67c-2 17-15 29-32 29h-2c-17 0-30-12-32-29l-7-67Z" fill="#D8E9F8" stroke="#ACC8DF" stroke-width="3"/>
+  <path d="M110 480h63" stroke="#B9D1E4" stroke-width="3"/>
+  <circle cx="271" cy="392" r="5" fill="#fff" fill-opacity=".82"/>
+  <circle cx="704" cy="383" r="7" fill="#fff" fill-opacity=".78"/>
+  <circle cx="705" cy="430" r="4" fill="#fff" fill-opacity=".72"/>
+  <path d="M259 251h20m-10-10v20M699 105h22m-11-11v22" stroke="#fff" stroke-opacity=".7" stroke-width="4" stroke-linecap="round"/>
+  <path d="M215 330c8-11 8-20 1-27m520 59c8-11 8-20 1-27" stroke="#fff" stroke-opacity=".82" stroke-width="4" stroke-linecap="round"/>
+</svg>
